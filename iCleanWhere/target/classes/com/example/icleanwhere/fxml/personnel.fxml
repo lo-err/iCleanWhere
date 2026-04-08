@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane prefHeight="1000.0" prefWidth="1920.0" stylesheets="@../css/style.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+    <top>
+        <VBox styleClass="top-container" BorderPane.alignment="CENTER">
+            <HBox alignment="CENTER_LEFT" spacing="15.0" styleClass="header">
+                <Label styleClass="app-title" text="iCleanWhere?">
+                    <font>
+                        <Font name="System Bold" size="24.0" />
+                    </font>
+                </Label>
+                <Label styleClass="app-subtitle" text="Campus Personnel Finder">
+                    <font>
+                        <Font size="16.0" />
+                    </font>
+                </Label>
+                <Region HBox.hgrow="ALWAYS" />
+            </HBox>
+            <HBox alignment="CENTER_LEFT" spacing="10.0" styleClass="nav-tabs">
+                <Button styleClass="nav-button" text="Menu" />
+                <Button styleClass="nav-active" text="All Personnel" />
+                <Region HBox.hgrow="ALWAYS" />
+            </HBox>
+        </VBox>
+    </top>
+   <bottom>
+        <VBox spacing="15.0" styleClass="filter-content" BorderPane.alignment="CENTER">
+         <VBox prefHeight="54.0" prefWidth="1920.0">
+            <children>
+                  <HBox alignment="CENTER_LEFT" prefHeight="77.0" prefWidth="1880.0" spacing="15.0" styleClass="filter-bar">
+                      <HBox spacing="10.0" />
+                  <TextField prefHeight="25.0" prefWidth="620.0" promptText="🔍 Search by name or location" />
+                  <ComboBox editable="true" prefHeight="25.0" prefWidth="608.0" />
+                  <ComboBox editable="true" prefHeight="25.0" prefWidth="620.0" />
+                  </HBox>
+            </children>
+         </VBox>
+            <Separator prefWidth="1920.0" />
+            <ScrollPane fitToWidth="true" prefHeight="872.0" prefWidth="1920.0" styleClass="personnel-scroll">
+                <GridPane hgap="20.0" styleClass="personnel-grid" vgap="20.0">
+                    <columnConstraints>
+                        <ColumnConstraints percentWidth="25.0" />
+                        <ColumnConstraints percentWidth="25.0" />
+                        <ColumnConstraints percentWidth="25.0" />
+                        <ColumnConstraints percentWidth="25.0" />
+                    </columnConstraints>
+
+                    <!-- Row 0 -->
+                    <VBox styleClass="personnel-card" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                        <HBox alignment="CENTER_LEFT" spacing="15.0">
+                            <Label styleClass="personnel-name" text="Maria Santos" />
+                            <Label styleClass="status-badge-available" text="available" />
+                            <Region HBox.hgrow="ALWAYS" />
+                        </HBox>
+                        <Label styleClass="personnel-location" text="📍 Near Main Entrance" />
+                        <Label styleClass="personnel-time" text="⏰ 7:00 AM - 3:00 PM" />
+                        <Label styleClass="personnel-extension" text="📞 Ext. 101" />
+                        <Label styleClass="personnel-description" text="Responsible for main building lobby and entrance areas. Available for general cleaning inquiries." wrapText="true" />
+                    </VBox>
+
+                    <VBox styleClass="personnel-card" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                        <HBox alignment="CENTER_LEFT" spacing="15.0">
+                            <Label styleClass="personnel-name" text="Pedro Reyes" />
+                            <Label styleClass="status-badge-busy" text="busy" />
+                            <Region HBox.hgrow="ALWAYS" />
+                        </HBox>
+                        <Label styleClass="personnel-location" text="📍 Science Building 2nd Floor" />
+                        <Label styleClass="personnel-time" text="⏰ 7:00 AM - 3:00 PM" />
+                        <Label styleClass="personnel-extension" text="📞 Ext. 403" />
+                        <Label styleClass="personnel-description" text="Specialized in laboratory cleaning and chemical spill response. Safety certified." wrapText="true" />
+                    </VBox>
+
+                    <VBox styleClass="personnel-card" GridPane.columnIndex="2" GridPane.rowIndex="0">
+                        <HBox alignment="CENTER_LEFT" spacing="15.0">
+                            <Label styleClass="personnel-name" text="Linda Ramos" />
+                            <Label styleClass="status-badge-available" text="available" />
+                            <Region HBox.hgrow="ALWAYS" />
+                        </HBox>
+                        <Label styleClass="personnel-location" text="📍 Gymnasium Entrance" />
+                        <Label styleClass="personnel-time" text="⏰ 10:00 AM - 6:00 PM" />
+                        <Label styleClass="personnel-extension" text="📞 Ext. 504" />
+                        <Label styleClass="personnel-description" text="Handles gymnasium and sports facility cleaning. Available for locker room maintenance." wrapText="true" />
+                    </VBox>
+
+                    <VBox styleClass="personnel-card" GridPane.columnIndex="3" GridPane.rowIndex="0">
+                        <HBox alignment="CENTER_LEFT" spacing="15.0">
+                            <Label styleClass="personnel-name" text="Rosa Garcia" />
+                            <Label styleClass="status-badge-available" text="available" />
+                            <Region HBox.hgrow="ALWAYS" />
+                        </HBox>
+                        <Label styleClass="personnel-location" text="📍 Library Ground Floor" />
+                        <Label styleClass="personnel-time" text="⏰ 8:00 AM - 4:00 PM" />
+                        <Label styleClass="personnel-extension" text="📞 Ext. 302" />
+                        <Label styleClass="personnel-description" text="Covers library areas including reading rooms and study halls. Maintains quiet environment." wrapText="true" />
+                    </VBox>
+
+                    <!-- Row 1 -->
+                    <VBox styleClass="personnel-card" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                        <HBox alignment="CENTER_LEFT" spacing="15.0">
+                            <Label styleClass="personnel-name" text="Carlos Mendoza" />
+                            <Label styleClass="status-badge-available" text="available" />
+                            <Region HBox.hgrow="ALWAYS" />
+                        </HBox>
+                        <Label styleClass="personnel-location" text="📍 Student Center" />
+                        <Label styleClass="personnel-time" text="⏰ 9:00 AM - 5:00 PM" />
+                        <Label styleClass="personnel-extension" text="📞 Ext. 601" />
+                        <Label styleClass="personnel-description" text="Maintains student lounges and common areas. Responds to student requests quickly." wrapText="true" />
+                    </VBox>
+
+                    <VBox styleClass="personnel-card" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                        <HBox alignment="CENTER_LEFT" spacing="15.0">
+                            <Label styleClass="personnel-name" text="Ana Lopez" />
+                            <Label styleClass="status-badge-available" text="available" />
+                            <Region HBox.hgrow="ALWAYS" />
+                        </HBox>
+                        <Label styleClass="personnel-location" text="📍 Gymnasium Entrance" />
+                        <Label styleClass="personnel-time" text="⏰ 10:00 AM - 6:00 PM" />
+                        <Label styleClass="personnel-extension" text="📞 Ext. 504" />
+                        <Label styleClass="personnel-description" text="Handles gymnasium and sports facility cleaning. Available for locker room maintenance." wrapText="true" />
+                    </VBox>
+
+                    <VBox styleClass="personnel-card" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                        <HBox alignment="CENTER_LEFT" spacing="15.0">
+                            <Label styleClass="personnel-name" text="Jose Rizal" />
+                            <Label styleClass="status-badge-busy" text="busy" />
+                            <Region HBox.hgrow="ALWAYS" />
+                        </HBox>
+                        <Label styleClass="personnel-location" text="📍 Admin Building" />
+                        <Label styleClass="personnel-time" text="⏰ 8:00 AM - 4:00 PM" />
+                        <Label styleClass="personnel-extension" text="📞 Ext. 202" />
+                        <Label styleClass="personnel-description" text="Handles administrative offices and meeting rooms." wrapText="true" />
+                    </VBox>
+
+                    <VBox styleClass="personnel-card" GridPane.columnIndex="3" GridPane.rowIndex="1">
+                        <HBox alignment="CENTER_LEFT" spacing="15.0">
+                            <Label styleClass="personnel-name" text="Clara Tan" />
+                            <Label styleClass="status-badge-available" text="available" />
+                            <Region HBox.hgrow="ALWAYS" />
+                        </HBox>
+                        <Label styleClass="personnel-location" text="📍 Cafeteria" />
+                        <Label styleClass="personnel-time" text="⏰ 11:00 AM - 7:00 PM" />
+                        <Label styleClass="personnel-extension" text="📞 Ext. 701" />
+                        <Label styleClass="personnel-description" text="Keeps cafeteria and dining areas clean. Available for spill cleanup." wrapText="true" />
+                    </VBox>
+               <rowConstraints>
+                  <RowConstraints />
+                  <RowConstraints />
+               </rowConstraints>
+                </GridPane>
+            </ScrollPane>
+        </VBox>
+   </bottom>
+</BorderPane>
